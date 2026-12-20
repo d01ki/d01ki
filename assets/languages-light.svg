@@ -3,22 +3,22 @@
 <style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
 <rect x=".75" y=".75" width="838.5" height="208.5" rx="12" fill="none" stroke="#d1d9e0" stroke-width="1.5"/>
 <text x="32.0" y="50" font-size="22" fill="#1f2328" text-anchor="start" font-weight="600">Languages</text>
-<rect x="32.0" y="78" width="549.7" height="12" rx="3" fill="#2f6bff"/>
+<rect x="32.0" y="78" width="549.9" height="12" rx="3" fill="#2f6bff"/>
 <circle cx="38" cy="131" r="6" fill="#2f6bff"/>
 <text x="56" y="138" font-size="21" fill="#1f2328">Python<tspan dx="10" fill="#59636e">72.7%</tspan></text>
-<rect x="585.7" y="78" width="104.9" height="12" rx="3" fill="#1f2328"/>
+<rect x="585.9" y="78" width="104.7" height="12" rx="3" fill="#1f2328"/>
 <circle cx="302" cy="131" r="6" fill="#1f2328"/>
 <text x="320" y="138" font-size="21" fill="#1f2328">Go<tspan dx="10" fill="#59636e">13.9%</tspan></text>
-<rect x="694.5" y="78" width="58.8" height="12" rx="3" fill="#7d8894"/>
+<rect x="694.7" y="78" width="58.7" height="12" rx="3" fill="#7d8894"/>
 <circle cx="566" cy="131" r="6" fill="#7d8894"/>
 <text x="584" y="138" font-size="21" fill="#1f2328">HTML<tspan dx="10" fill="#59636e">7.8%</tspan></text>
 <rect x="757.3" y="78" width="22.0" height="12" rx="3" fill="#a9b8f5"/>
 <circle cx="38" cy="173" r="6" fill="#a9b8f5"/>
 <text x="56" y="180" font-size="21" fill="#1f2328">JavaScript<tspan dx="10" fill="#59636e">2.9%</tspan></text>
-<rect x="783.3" y="78" width="9.1" height="12" rx="3" fill="#b4bec8"/>
+<rect x="783.4" y="78" width="9.1" height="12" rx="3" fill="#b4bec8"/>
 <circle cx="302" cy="173" r="6" fill="#b4bec8"/>
 <text x="320" y="180" font-size="21" fill="#1f2328">CSS<tspan dx="10" fill="#59636e">1.2%</tspan></text>
-<rect x="796.4" y="78" width="11.6" height="12" rx="3" fill="#dde3e9"/>
+<rect x="796.5" y="78" width="11.5" height="12" rx="3" fill="#dde3e9"/>
 <circle cx="566" cy="173" r="6" fill="#dde3e9"/>
 <text x="584" y="180" font-size="21" fill="#1f2328">Other<tspan dx="10" fill="#59636e">1.5%</tspan></text>
 </svg>
